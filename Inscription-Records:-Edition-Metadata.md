@@ -1,4 +1,3 @@
-# INSCRIPTION RECORDS: EDITION METADATA {#inscription-records:-edition-metadata}
 
 ## teiHeader elements {#teiheader-elements}
 
