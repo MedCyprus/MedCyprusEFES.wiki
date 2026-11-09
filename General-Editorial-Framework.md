@@ -26,6 +26,8 @@ For example: **MedCY.009.010**
 
 <u>Title of Document:</u> A name we ascribe to each inscription, which as a rule reflects the inscription’s iconographic context. In the display of the list of Inscriptions in EFES, the following information appears, along with the title, so that the user can distinguish between inscriptions with similar or identical titles from different monuments/periods: Inscription ID no. - title - location - date
 
+_Image Here_
+
 # Editors
 ```
 <editor xml:id="tp" role="author encoding">Theocharis Petrou</editor>
