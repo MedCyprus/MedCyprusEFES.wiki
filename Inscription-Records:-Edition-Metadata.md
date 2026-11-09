@@ -59,7 +59,7 @@ For the correspondence between date ranges and the values assigned to notBefore/
 | Late tenth to early eleventh century | 0967 | 1033 |
 | Mid-tenth to early eleventh century | 0934 | 1033 |
 | First quarter tenth century | 0901 | 0925 |
-| Second quarter tenth century | 926 | 950 |
+| Second quarter tenth century | 0926 | 0950 |
 | Third quarter tenth century | 0951 | 0975 |
 | Last quarter tenth century | 0976 | 1000 |
 
