@@ -104,7 +104,7 @@ Both in Locations (locations.xml authority list) and in individual inscription r
   * Dated via textual or linguistic context (other than explicit date or titles) of the inscription  
 * Titulature  
   * Dated by the use of official titles in inscriptions  
-* Written evidence  
+* Written-evidence  
   * Dated by information provided by written sources (e.g., historiographical works, archival documents, hagiographic texts, etc.)
 
 NB: The conventional term “layer” is employed to identify successive phases or different episodes of painted decoration in individual monuments for which there are extant, visible remains. Ascription of murals to a single layer, especially when the proposed dating is of low or medium precision, does not necessarily imply that they were all executed at the same time within the layer’s assigned date range.  
