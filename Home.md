@@ -1,1 +1,1 @@
-Encoding Documentation for MedCyprus
+This is the documentation of the encoding practices that have been adopted by the [MedCyprus project](https://medcyprus.ucy.ac.cy/). In general, the project follows the [Epidoc Guidelines](https://epidoc.stoa.org/gl/latest/). The documentation provides specific instructions for encoders, and also identifies particular cases that MedCyprus inscriptions present, as well as how to handle them. 
