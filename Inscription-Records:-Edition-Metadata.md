@@ -1,15 +1,15 @@
 
-## teiHeader elements {#teiheader-elements}
+## teiHeader elements
 
-### origPlace {#origplace}
+### origPlace
 
-**<origPlace>**: the name of the monument where the inscription is located, e.g.,  
+**\<origPlace\>**: the name of the monument where the inscription is located, e.g.,  
 ```
 <origPlace ref="locations.xml#Asinou" n="6th">Niketari, Panagia Phorbiotissa or Asinou</origPlace>
 ```
 NB: The @ref attribute serves as a link to the relevant entry in the locations.xml authority list. In EFES, the name of the monument is a live link that leads to the relevant entry in Locations, where the user can find general information on the monument and its mural decoration (see Appendix 2).
 
-### repository {#repository}
+### repository
 
 **\<repository\>**: here, for inscription-bearing mural fragments removed from a monument and kept in a museum or another repository, we indicate the name of the repository, followed by the relevant inventory number ascribed to the mural fragment by the museum if such a number exists \<idno\>. For inscriptions that remain in situ, which is the majority, we simply state “n/a".  
 NB: in EFES, the name of the repository is a live link that leads to the relevant entry in Locations (locations.xml authority list), where the user can find general information on the repository in question (see Appendix 2). On the other hand, when the value is n/a, then the Repository field is hidden.  
@@ -28,7 +28,7 @@ When in situ:
 </msIdentifier>
 ```
 
-### provenance {#provenance}
+### provenance
 
 **\<provenance\>**: here we record whether we were able to study the inscriptions in situ, either in a monument or a museum, or not. The recorded information includes the date of the visit as well as the person responsible for the documentation. E.g.,   
 ```
@@ -41,7 +41,7 @@ In those instances, where we were not able to access and study in situ, then thi
  E.g.,   
 `<provenance type="not-observed">Currently inaccessible (located in a Turkish military zone in occupied north Cyprus)</provenance>`
 
-### origDate {#origdate}
+### origDate
 
 **\<origDate\>**: the date or date range to which the inscription is ascribed, as a rule dependent on the dating of the painting layer or phase to which the mural bearing it belongs.  
 NB: the dating corresponds to the date ascribed to the painting layers/phases of each monument in Locations (locations.xml authority list).  
@@ -64,11 +64,13 @@ For the correspondence between date ranges and the values assigned to notBefore/
 | Last quarter tenth century | 0976 | 1000 |
 
 e.g.   
-\<origDate notBefore="0967" notAfter="1000" precision="medium"\>  
+```
+<origDate notBefore="0967" notAfter="1000" precision="medium">  
 Late tenth century  
-\</origDate\>  
+</origDate>
+```  
 NB: @precision="low" means a *circa* date  
-@precision="medium" means a century or similar where figures in attributes are arbitrary
+`@precision="medium"` means a century or similar where figures in attributes are arbitrary
 
 If there are alternative views on the dating of a monument or painted layer to which an inscription belongs, we provide them, both in Locations and in the relevant inscription records.   
 \- in Locations (locations.xml authority list) conflicting dates of painting layers appear like this:   
@@ -116,7 +118,7 @@ Mark-up
  \<origDate notBefore="1167" notAfter="1233" precision="medium" evidence="artistic-style"\>Late 12th century-Early 13th century\</origDate\>  
 When there is only one identified painting phase in a monument, this is marked-up as n=”single” (displayed as Painting phase: n/a).
 
-### objectDesc: supportDesc and layoutDesc {#objectdesc:-supportdesc-and-layoutdesc}
+### objectDesc: supportDesc and layoutDesc
 
 **\<objectDesc\>**: here we provide information related to the materiality of the inscription (support, placement within the building, layout on the painted wall surface). Within \<objectDesc\>, the following elements are included:   
 **\<supportDesc\>**: information on the material support of the inscription, its state of preservation, its placement within the building, and its dimensions, e.g.  
@@ -137,7 +139,7 @@ Notes:
 \<layout\>On either side of the figure's head\</layout\>  
 \</layoutDesc\>
 
-### handDesc {#handdesc}
+### handDesc
 
 **\<handDesc\>**: description of the letters and information on letter height, where this information is available (height unit=”cm”); if there is no available information, then we do not mention letter height. Descriptions are concise and brief and concern: colour of letters and colour of background against which they are painted; the presence of ruled guidelines; use of majuscules or minuscules; use of special characters, ligatures, abbreviations, superscript/subscript, accents and breathings; punctuation. NB: if reference is made to a specific word from the inscription, no quotation marks. E.g.,   
 \<handDesc\>  
@@ -145,7 +147,7 @@ Notes:
 \</handNote\>  
 \</handDesc\>
 
-### decoDesc: iconography {#decodesc:-iconography}
+### decoDesc: iconography
 
 **\<decoDesc\>**: Here we provide summary information on the imagery (\<rs type="iconography"\>) depicted on the painted wall surface alongside the inscription. The \<ref\> attributes serve as links to the relevant entries in the iconography.xml authority list. E.g.,   
 \<decoDesc\>  
@@ -157,7 +159,7 @@ NB: Only the first entry, containing the prose description, is displayed in EFES
 When an inscription is not associated with a figural representation, then  
 	\<rs type="iconography"\>None\</rs\>
 
-### profileDesc {#profiledesc}
+### profileDesc
 
 **\<profileDesc\>**: here we provide information on aspects of the inscription (text-profile), namely the text category to which it belongs and the sources from which the text of the edition was constituted. Within \<profileDesc\> the following elements are included:   
 **\<textClass\>**: here we indicate the text category or categories to which an inscription may belong, using a controlled vocabulary elaborated specifically for the needs of MedCyprus (text-types.xml). Where applicable, correspondences with other epigraphic vocabularies / ontologies are also indicated here. E.g.,  
@@ -174,9 +176,9 @@ Note: For the text categories employed by MedCyprus, see Appendix 3.
 
 NB: The inscriptions that are included in the corpus are those that survive either in situ or in old photographs (published or archival) to which we have access. As a rule, we do not include lost inscriptions for which there is no documentation (photograph, drawing, or edition) that we can ourselves check. On the other hand, even if only a few letters survive on the wall surface, these are included in the corpus.
 
-## Text-related metadata {#text-related-metadata}
+## Text-related metadata
 
-### Apparatus criticus {#apparatus-criticus}
+### Apparatus criticus
 
 (1) An automatically generated (“mini-apparatus”) section immediately beneath the text displays all instances of \<choice\>\<sic\>x\</sic\>\<corr\>y\</corr\>\</choice\> in the text, *i.e.* any substituted letters, irregular/phonetic spellings or grammatical endings, errors that are kept as written in the interpretative text. E.g.,  
 \<choice\>\<sic\>ΜΑΡΗΑ\</sic\>\<corr\>ΜΑΡΙΑ\</corr\>\</choice\>. The sic version appears in the interpretative text, as normal. The corr version appears beneath the text, in the form:  
@@ -191,7 +193,7 @@ E.g.,
 
 NB: general notes that concern the entirety of the inscription and not a specific line/word, will appear at the beginning of the Apparatus, as is currently the default in EFES. 
 
-### Translation {#translation}
+### Translation
 
 **\<div type="translation"\>**: here we provide an English translation of the text. Unless otherwise indicated, translations are by the MedCyprus editors. If our translation reproduces an earlier published translation, this is clearly stated, e.g.   
 (after \<ptr target="\#Ševčenko2012"/\>, 79\)   
@@ -204,7 +206,7 @@ Line 1-2: Not usefully translated
 Line 3-4: *translation*  
 For missing or illegible characters, then, \[..?..\]
 
-### Commentary {#commentary}
+### Commentary
 
 **\<div type="commentary"\>**: brief and concise comments on the language and the content of the inscription. Interesting linguistic, grammatical and syntactical phenomena are pointed out (without the use of quotation marks for cited words). It is here that we identify the source of quotations, liturgical or other, with relevant bibliographic references. Examples:   
 Text: Prayer of Prothesis / Ezek. 37:12 (for exact quotations)  
@@ -213,7 +215,7 @@ For these, we make use of the *TLG* and the *The Cambridge Grammar of Medieval a
 Biblical references are cited according to the conventions of the Chicago Manual of Style.  
 References to historical figures are linked to the Persons Attested Index (persons.xml authority list) or, if not included in our corpus, to other prosopographies (e.g., [https\://pbw2016.kdl.kcl.ac.uk/](https://pbw2016.kdl.kcl.ac.uk/)).
 
-### Bibliography {#bibliography}
+### Bibliography
 
 **\<div type="bibliography"\>**: here are listed all the bibliographical references to earlier editions of the inscription, including the specific page(s) and fig/pl/drawing no., e.g.,  
 \<listBibl\>  
