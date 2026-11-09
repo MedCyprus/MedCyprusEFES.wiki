@@ -1,0 +1,1 @@
+Encoding Documentation for MedCyprus
