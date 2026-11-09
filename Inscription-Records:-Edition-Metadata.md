@@ -3,9 +3,9 @@
 
 ### origPlace {#origplace}
 
-**\<origPlace\>**: the name of the monument where the inscription is located, e.g.,  
+**<origPlace>**: the name of the monument where the inscription is located, e.g.,  
 ```
-<origPlace ref="locations.xml\#Asinou" n="6th"\>Niketari, Panagia Phorbiotissa or Asinou\</origPlace\>
+<origPlace ref="locations.xml#Asinou" n="6th">Niketari, Panagia Phorbiotissa or Asinou</origPlace>
 ```
 NB: The @ref attribute serves as a link to the relevant entry in the locations.xml authority list. In EFES, the name of the monument is a live link that leads to the relevant entry in Locations, where the user can find general information on the monument and its mural decoration (see Appendix 2).
 
@@ -14,25 +14,32 @@ NB: The @ref attribute serves as a link to the relevant entry in the locations.x
 **\<repository\>**: here, for inscription-bearing mural fragments removed from a monument and kept in a museum or another repository, we indicate the name of the repository, followed by the relevant inventory number ascribed to the mural fragment by the museum if such a number exists \<idno\>. For inscriptions that remain in situ, which is the majority, we simply state “n/a".  
 NB: in EFES, the name of the repository is a live link that leads to the relevant entry in Locations (locations.xml authority list), where the user can find general information on the repository in question (see Appendix 2). On the other hand, when the value is n/a, then the Repository field is hidden.  
 When in museum:  
-\<msIdentifier\>  
-\<repository ref="locations.xml\#rep1"\>Byzantine Museum of the Cultural Foundation Archbishop Makarios III\</repository\>  
-\<idno\>71-157\</idno\>  
-\</msIdentifier\>
+```
+<msIdentifier>  
+<repository ref="locations.xml#rep1">Byzantine Museum of the Cultural Foundation Archbishop Makarios III</repository>  
+<idno>71-157</idno>  
+</msIdentifier>
+```
 
 When in situ:  
-\<msIdentifier\>  
-\<msName\>n/a\</msName\>  
-\</msIdentifier\>
+```
+<msIdentifier>  
+<msName>n/a</msName>  
+</msIdentifier>
+```
 
 ### provenance {#provenance}
 
 **\<provenance\>**: here we record whether we were able to study the inscriptions in situ, either in a monument or a museum, or not. The recorded information includes the date of the visit as well as the person responsible for the documentation. E.g.,   
-\<provenance when="2022"\>  
-\</provenance\>  
-\<provenance type="observed" resp="\#tp"\>31/08/2022  
-\</provenance\>  
-In those instances, where we were not able to access and study in situ, then this is likewise indicated here, along with the reason why. E.g.,   
-\<provenance type="not-observed"\>Currently inaccessible (located in a Turkish military zone in occupied north Cyprus)\</provenance\>
+```
+<provenance when="2022">  
+</provenance>  
+<provenance type="observed" resp="#tp">31/08/2022  
+</provenance>  
+```
+In those instances, where we were not able to access and study in situ, then this is likewise indicated here, along with the reason why.
+ E.g.,   
+`<provenance type="not-observed">Currently inaccessible (located in a Turkish military zone in occupied north Cyprus)</provenance>`
 
 ### origDate {#origdate}
 
